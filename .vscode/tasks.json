@@ -42,7 +42,7 @@
     {
       "label": "Cleanup Build",
       "type": "shell",
-      "command": "./ns3 clean",
+      "command": "./ns3 clean && rm -rf ../build",
       "options": {
         "cwd": "${workspaceFolder}/ns3"
       },
